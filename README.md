@@ -23,7 +23,7 @@
 ---
 
 <p align="center">
-  <video src="https://raw.githubusercontent.com/alphankilicaslan/AlpGesture/main/assets/alpgesture_demo.mp4" controls muted loop width="84%"></video>
+  <img src="assets/alpgesture_demo.gif" alt="AlpGesture Demo" width="84%" />
   <br/>
   <sub><b>AlpGesture — Canlı 60 FPS El İskeleti HUD, Otomasyon Kuralları, Hava Faresi ve Hologram Stüdyosu</b></sub>
 </p>
