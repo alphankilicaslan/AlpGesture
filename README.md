@@ -5,7 +5,7 @@
 <h1 align="center">AlpGesture</h1>
 
 <p align="center">
-  <b>Iron Man Tarzı Gerçek Zamanlı El Hareketi Otomasyonu, Hava Faresi &amp; 3D/2D Hologram Stüdyosu</b>
+  <b>Gerçek Zamanlı El Hareketi Otomasyonu, Hava Faresi &amp; 3D/2D Hologram Stüdyosu</b>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 ---
 
 <p align="center">
-  <img src="assets/alpgesture_ui.png" alt="AlpGesture Kontrol Paneli" width="84%" />
+  <video src="https://raw.githubusercontent.com/alphankilicaslan/AlpGesture/main/assets/alpgesture_demo.mp4" controls muted loop width="84%"></video>
   <br/>
   <sub><b>AlpGesture — Canlı 60 FPS El İskeleti HUD, Otomasyon Kuralları, Hava Faresi ve Hologram Stüdyosu</b></sub>
 </p>
@@ -32,7 +32,7 @@
 
 ## 🎯 AlpGesture Ne İşe Yarar?
 
-**AlpGesture**, standart web kameranızı yüksek hassasiyetli bir **Iron Man el hareketi kumandasına** dönüştürür. Masaüstünden YouTube'a, Instagram Reels'tan Discord'a ve 3D/2D hologramlara kadar her şeyi elinizi klavyeye götürmeden kontrol edebilirsiniz.
+**AlpGesture**, standart web kameranızı yüksek hassasiyetli bir **el hareketi kumandasına** dönüştürür. Masaüstünden YouTube'a, Instagram Reels'tan Discord'a ve 3D/2D hologramlara kadar her şeyi elinizi klavyeye götürmeden kontrol edebilirsiniz.
 
 ---
 
